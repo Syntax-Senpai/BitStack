@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "BitStack",
+    "slug": "BitStack-hackathon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/BitStack-Icon.jpg",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/BitStack-Icon.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.BitStack",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/BitStack-Icon.jpg",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.BitStack"
+    },
+    "web": {
+      "favicon": "./assets/images/BitStack-Icon.jpg",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-router",
+      "expo-web-browser"
+    ],
+    "scheme": "BitStack",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/e280f69a-fd84-4a40-81e9-dc1fa04a2ce9"
+    },
+    "owner": "syntax-senpai",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "e280f69a-fd84-4a40-81e9-dc1fa04a2ce9"
+      }
+    }
+  }
+}
